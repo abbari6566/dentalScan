@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+starter-kit/node_modules/
+
+# Next.js build output
+.next/
+starter-kit/.next/
+out/
+starter-kit/out/
+
+# Environment files
+.env
+.env.*
+!.env.example
+starter-kit/.env
+starter-kit/.env.*
+!starter-kit/.env.example
+
+# Local databases
+starter-kit/prisma/dev.db
+starter-kit/prisma/dev.db-journal
+starter-kit/prisma/*.db
+starter-kit/prisma/*.db-journal
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript and tool caches
+*.tsbuildinfo
+.eslintcache
+starter-kit/.eslintcache
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
